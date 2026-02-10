@@ -1,2 +1,7 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+With a passion for simplifying technology for businesses, he is an
+Azure Enthusiast who helps clients migrate and up-skill on cloud and
+related technologies, such as Azure, Kubernetes, Terraform, and
+Data Engineering. He is a Microsoft Certified Trainer and an Azure
+DevOps Expert, with over two years of experience as a Subject
+Matter Expert at CloudThat, a leading cloud training and consulting
+company.
